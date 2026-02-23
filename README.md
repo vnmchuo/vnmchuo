@@ -55,6 +55,6 @@ production-grade engineering from demo code.
 
 ## 📫 Let's Connect
 
-[LinkedIn](https://linkedin.com/in/your-profile](https://www.linkedin.com/in/virgilius-nana-manek) · [Email](mailto:virgiliusnanamanek@yahoo.com)
+[LinkedIn](https://linkedin.com/in/your-profile](https://www.linkedin.com/in/virgilius-nana-manek)) · [Email](mailto:virgiliusnanamanek@yahoo.com)
 
 *"Ship it. Instrument it. Understand it."*
